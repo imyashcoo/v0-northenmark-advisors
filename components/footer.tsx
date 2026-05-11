@@ -71,7 +71,7 @@ export function Footer() {
               By Invitation
             </p>
             <p className="mt-1 text-sm text-muted-foreground/60">
-              sanjay@northenmarkadvisor.com
+              sanjay@northernmarkadvisors.com
             </p>
           </motion.div>
         </div>
