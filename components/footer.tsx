@@ -73,6 +73,9 @@ export function Footer() {
             <p className="mt-1 text-sm text-muted-foreground/60">
               sanjay@northernmarkadvisors.com
             </p>
+            <p className="mt-1 text-sm text-muted-foreground/60">
+              +91 9871759935
+            </p>
           </motion.div>
         </div>
 

@@ -51,6 +51,11 @@ export function Contact() {
                   <br />
                   sanjay@northernmarkadvisors.com
                 </p>
+                <p className="text-sm text-muted-foreground">
+                  <span className="text-foreground">Phone</span>
+                  <br />
+                  +91 9871759935
+                </p>
               </div>
             </div>
           </motion.div>
