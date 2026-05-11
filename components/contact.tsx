@@ -44,12 +44,12 @@ export function Contact() {
                 <p className="text-sm text-muted-foreground">
                   <span className="text-foreground">General Inquiries</span>
                   <br />
-                  inquiries@northernmark.com
+                  sanjay@northenmarkadvisor.com
                 </p>
                 <p className="text-sm text-muted-foreground">
                   <span className="text-foreground">New Mandates</span>
                   <br />
-                  mandates@northernmark.com
+                  sanjay@northenmarkadvisor.com
                 </p>
               </div>
             </div>

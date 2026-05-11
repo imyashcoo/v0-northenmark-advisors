@@ -3,8 +3,8 @@
 import { motion } from "framer-motion"
 
 const stats = [
-  { value: "$2.5B+", label: "Capital Raised" },
-  { value: "85+", label: "Transactions Advised" },
+  { value: "$1B+", label: "Capital Raised" },
+  { value: "10+", label: "Transactions Advised" },
   { value: "9", label: "Sector Verticals" },
   { value: "12+", label: "Years Experience" },
 ]
